@@ -1,4 +1,6 @@
 # seller-fees-mcp
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-narwhalthepong-seller-fees-mcp-67027587/badge.svg)](https://www.tensorblock.co/mcp/servers/github-narwhalthepong-seller-fees-mcp-67027587)
+
 
 A free Model Context Protocol (MCP) server that works out seller fees, payouts and break-even prices for **Gumroad, Stripe, PayPal and Etsy** (US sellers, USD). Everything runs locally: no API key, no account, no network calls.
 
